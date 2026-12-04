@@ -1,11 +1,12 @@
 # SoccerBox ⚽
 
-Football on your desktop, one click away. Upcoming fixtures, a live board that only shows games you can actually watch, and a distraction-free player.
+Football one click away — on your laptop and on your TV. Upcoming fixtures, a live board that only shows games you can actually watch, and a distraction-free player.
 
 <p align="center">
   <a href="https://github.com/FitVelocity/soccerbox-downloads/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/FitVelocity/soccerbox-downloads?label=latest&style=flat-square"></a>
   <img alt="macOS" src="https://img.shields.io/badge/macOS-12%2B-lightgrey?style=flat-square">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%2F11-0078D4?style=flat-square">
+  <img alt="Android TV" src="https://img.shields.io/badge/Android%20TV-8.0%2B-3DDC84?style=flat-square">
 </p>
 
 ## Install
@@ -24,7 +25,12 @@ irm https://github.com/FitVelocity/soccerbox-downloads/releases/latest/download/
 
 Either one installs the app for the current user and opens it. Re-run the same command to update.
 
-Prefer a manual install? Grab `SoccerBox-mac-universal.dmg` or `SoccerBox-win-x64.exe` from **[Releases](https://github.com/FitVelocity/soccerbox-downloads/releases/latest)**.
+**Android TV / Google TV** — download [`SoccerBox-tv.apk`](https://github.com/FitVelocity/soccerbox-downloads/releases/latest/download/SoccerBox-tv.apk), then either:
+
+- install it with the **Downloader** app on the TV (enter that URL; allow installs from unknown sources), or
+- from a computer with `adb`: `adb connect <tv-ip>:5555 && adb install -r SoccerBox-tv.apk`
+
+Prefer a manual install? Grab `SoccerBox-mac-universal.dmg`, `SoccerBox-win-x64.exe` or `SoccerBox-tv.apk` from **[Releases](https://github.com/FitVelocity/soccerbox-downloads/releases/latest)**.
 
 ## First run
 
@@ -37,16 +43,17 @@ A short welcome card asks which clubs you follow — tap a few and you're done. 
 - **Upcoming schedule** — fixtures with day, time and countdown. Informational only: no "stream starts in 10 minutes" dead ends.
 - **Focused player** — the game fills the window, the clutter doesn't. **Esc** stops playback and takes you back.
 - **TV mode** — `F10` for a 10-foot layout; `F11` fullscreen; arrow keys and `Enter` work like a remote.
+- **Android TV app** — same board in horizontal rows: D-pad left/right to browse, **OK** to watch, **Back** to return. Games open full-screen; no mouse needed.
 - **Remembers everything** — teams, TV mode, window size and position.
 - **Stays current** — the footer shows the version and checks for newer releases.
 
 ## Requirements
 
-- **macOS 12+** (Apple Silicon and Intel share one DMG) or **Windows 10/11 (x64)**
+- **macOS 12+** (Apple Silicon and Intel share one DMG), **Windows 10/11 (x64)**, or **Android TV / Google TV 8.0+**
 - An internet connection
 
 ## Notes
 
 - SoccerBox doesn't host or redistribute video; it's a viewer.
-- Builds aren't notarized/signed by a platform vendor. The one-line installers avoid the usual warnings; a manual install needs one "Open Anyway" (macOS) or "More info → Run anyway" (Windows) the first time.
+- Builds aren't notarized/signed by a platform vendor. The one-line installers avoid the usual warnings; a manual install needs one "Open Anyway" (macOS) or "More info → Run anyway" (Windows) the first time. Android TV asks once for permission to install unknown apps.
 - To reset the app, quit it and remove its settings folder: `~/Library/Application Support/SoccerBox` on macOS, `%APPDATA%\SoccerBox` on Windows.
