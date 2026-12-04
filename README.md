@@ -47,7 +47,7 @@ A short welcome card asks which clubs you follow — tap a few and you're done. 
 - **Focused player** — the game fills the window, the clutter doesn't. **Esc** stops playback and takes you back.
 - **TV mode** — `F10` for a 10-foot layout; `F11` fullscreen; arrow keys and `Enter` work like a remote.
 - **Android TV app** — same board in horizontal rows: D-pad left/right to browse, **OK** to watch, **Back** to return. Games open full-screen; no mouse needed.
-- **iPhone / iPad app** — live games first, upcoming fixtures underneath; tap to watch full-screen and swipe back to return.
+- **iPhone / iPad app** — live games and upcoming fixtures, search, followed teams with their next game, a first-run tour, and a full-screen player with play/pause, ±10 s and a seek bar.
 - **Remembers everything** — teams, TV mode, window size and position.
 - **Stays current** — the footer shows the version and checks for newer releases.
 
